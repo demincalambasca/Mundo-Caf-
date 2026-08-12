@@ -1,24 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5eee6;
+    color: #3e2723;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
+.productos {
+    padding: 40px;
+    text-align: center;
+}
 
-        header {
-            background-color: #6f4e37;
-            color: white;
-            padding: 25px;
-            text-align: center;
-        }
+.productos h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
 
-        .logo {
-            font-size: 30px;
-            font-weight: bold;
-        }
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
 
-        button {
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
+.producto {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.producto h3 {
+    font-size: 22px;
+}
+
+.producto p {
+    line-height: 1.5;
+}
+
+.precio {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+.producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.producto {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.producto h3 {
+    color: #5a321e;
+    font-size: 22px;
+}
+
+.producto p {
+    color: #555;
+}
+
+.producto .precio {
+    color: #8b4513;
+    font-size: 20px;
+    font-weight: bold;
+}
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    width: 280px;
+}
+header {
+    background-color: #6f4e37;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav button {
+    background-color: white;
+    color: #6f4e37;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bienvenida {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ead8c0;
+}
+
+.bienvenida h1 {
+    font-size: 40px;
+    color: #4b2e20;
+}
+
+.bienvenida p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.bienvenida button {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.bienvenida button:hover {
+    background-color: #4b2e20;
+}
